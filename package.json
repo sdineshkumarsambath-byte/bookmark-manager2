@@ -1,0 +1,32 @@
+{
+  "name": "bookmark-manager",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/server.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "gendb": "prisma generate",
+    "migrate": "prisma migrate dev",
+    "test": "vitest run --exclude tests/integration/**",
+    "test:integration": "vitest run tests/integration --config vitest.integration.config.ts",
+    "sanity": "bun run lint && bun run typecheck && bun run test",
+    "lint": "eslint . --ext .ts"
+  },
+  "dependencies": {
+    "@graphql-yoga/node": "^3.9.1",
+    "@prisma/client": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "graphql": "^16.10.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "eslint": "^9.17.0",
+    "prisma": "^6.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.67.0",
+    "vitest": "^2.1.8"
+  }
+}
