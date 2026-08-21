@@ -31,6 +31,6 @@ jobs:
           bun-version: latest
       - run: bun install --frozen-lockfile
       - run: bun run gendb
-      - run: bun run migrate -- --name ci
+      - run: bun run migrate -- --name ci --skip-generate
       - run: bun run sanity
       - run: bun run test:integration
