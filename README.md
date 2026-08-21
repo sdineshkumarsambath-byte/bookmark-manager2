@@ -1,6 +1,6 @@
 # Bookmark Manager GraphQL API
 
-A small Bookmark Manager API built with Bun, TypeScript, GraphQL Yoga, Prisma, and PostgreSQL.
+A GraphQL API for organizing and managing bookmarks with folders, search, and cursor-based pagination. Built with Bun, TypeScript, GraphQL Yoga, Prisma, and PostgreSQL.
 
 ## Setup
 
